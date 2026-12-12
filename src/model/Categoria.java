@@ -10,12 +10,12 @@ public class Categoria implements Mostrable {
     private String descripcion;
     private boolean activa;
 
-    //Alta nueva desde consola
+    //Alta nueva
     public Categoria(String nombre, String descripcion) throws DatosInvalidosException {
         this(0, nombre, descripcion, true);
     }
 
-    //Alta desde SQLite
+    //Reconstruccion desde SQL
     public Categoria(int id, String nombre, String descripcion, boolean activa)
             throws DatosInvalidosException {
         if (nombre == null || nombre.trim().isEmpty()) {
@@ -39,7 +39,6 @@ public class Categoria implements Mostrable {
         this.activa = false;
     }
     
-    //Getters y Setters
 
     public int getId() {
         return id;
@@ -54,10 +53,12 @@ public class Categoria implements Mostrable {
         }
         this.id = id;
     }
+    
 
     public String getNombre() {
         return nombre;
     }
+    
 
     public void setNombre(String nombre) throws DatosInvalidosException {
         if (nombre == null || nombre.trim().isEmpty()) {
@@ -65,10 +66,12 @@ public class Categoria implements Mostrable {
         }
         this.nombre = nombre.trim();
     }
+    
 
     public String getDescripcion() {
         return descripcion;
     }
+    
 
     public void setDescripcion(String descripcion) throws DatosInvalidosException {
         if (descripcion == null || descripcion.trim().isEmpty()) {
@@ -76,16 +79,19 @@ public class Categoria implements Mostrable {
         }
         this.descripcion = descripcion.trim();
     }
+    
 
     public boolean isActiva() {
         return activa;
     }
+    
 
     @Override
     public String mostrarInformacion() {
         String estadoTexto = activa ? "ACTIVA" : "INACTIVA";
         return String.format("[ID: %d] %s - %s (%s)", id, nombre, descripcion, estadoTexto);
     }
+    
 
     @Override
     public String toString() {

@@ -15,13 +15,13 @@ public class Usuario implements Mostrable {
     private boolean activo;
     private Rol rol;
 
-    //Alta de nuevo usuario desde el sistema
+    //Alta de usuario nuevo
     public Usuario(String nombre, String apellido, String email, String contrasena, Rol rol)
             throws DatosInvalidosException {
         this(0, nombre, apellido, email, contrasena, LocalDate.now().toString(), true, rol);
     }
 
-    //Alta desde SQLite
+    //Reconstruccion desde SQL
     public Usuario(int id, String nombre, String apellido, String email, String contrasena,
                    String fechaAlta, boolean activo, Rol rol) throws DatosInvalidosException {
         validarTexto(nombre, "El nombre no puede estar vacío.");

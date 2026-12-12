@@ -22,13 +22,13 @@ public abstract class Producto implements Mostrable, Descontable {
     private String estado;
     private double porcentajeDescuento;
 
-    //Alta de producto nuevo desde el sistema
+    //Alta de producto nuevo
     protected Producto(String codigo, String nombre, String descripcion, double precioBase,
                        Categoria categoria, int stock, double peso) throws DatosInvalidosException {
         this(0, codigo, nombre, descripcion, precioBase, categoria, stock, peso, ESTADO_ACTIVO, 0.0);
     }
 
-    //Alta desde SQLite
+    //Reconstruccion desde SQL
     protected Producto(int id, String codigo, String nombre, String descripcion, double precioBase,
                        Categoria categoria, int stock, double peso, String estado,
                        double porcentajeDescuento) throws DatosInvalidosException {

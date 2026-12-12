@@ -14,12 +14,12 @@ public class Rol implements Mostrable {
     private String nombre;
     private String descripcion;
 
-    //Alta de rol desde el sistema
+    //Alta de rol
     public Rol(String nombre, String descripcion) throws DatosInvalidosException {
         this(0, nombre, descripcion);
     }
 
-    //Alta desde SQLite
+    //Reconstruccion desde SQL
     public Rol(int id, String nombre, String descripcion) throws DatosInvalidosException {
         if (nombre == null || nombre.trim().isEmpty()) {
             throw new DatosInvalidosException("El nombre del rol no puede estar vacío.");
