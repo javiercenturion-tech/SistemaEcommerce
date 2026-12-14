@@ -37,3 +37,8 @@ Cuando se crea la base por primera vez, se cargan estos usuarios de prueba:
 1. Abrir el proyecto en Eclipse.
 2. Ejecutar `ui.Main` como *Java Application*.
 3. Navegar por el menú principal (opciones `0` a `13`) desde la consola.
+
+
+## URL de GitHub: 
+
+https://github.com/javiercenturion-tech/SistemaEcommerce.git
